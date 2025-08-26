@@ -1,0 +1,4 @@
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.ipynb filter=lfs diff=lfs merge=lfs -text
+UAS.ipynb filter=lfs diff=lfs merge=lfs -text
+data_crime_teks_manual.csv filter=lfs diff=lfs merge=lfs -text
